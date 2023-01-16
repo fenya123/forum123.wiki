@@ -33,7 +33,7 @@ The next steps is for reviewer. After PR has been approved:
 4. Remove old feature branch.
 
 
-## About commit message
+### About commit message
 Since we squash all commits into one, we need to provide a descriptive commit message.
 
 - First line is a ticket number, colon, whitespace, and ticket title copied as is.
