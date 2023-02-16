@@ -120,3 +120,9 @@ Cookie: theme=light; sessionToken=abc123
 ...
 ```
 This way, the server knows that this HTTP request is related to the previous one.
+
+
+***
+
+
+Also [this](https://stackoverflow.com/questions/3804209/what-are-sessions-how-do-they-work#answer-38865458) stackoverflow answer may help to understand.
