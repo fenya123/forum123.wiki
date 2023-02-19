@@ -39,6 +39,7 @@ Since we squash all commits into one, we need to provide a descriptive commit me
 - First line is a ticket number, colon, whitespace, and ticket title copied as is.
 - Second line is empty.
 - Third line and below is the ticket description copied as is in Markdown format.
+  But if markdown has some heading in it - lines with one/more leading hashtags (`### Heading`) - then we have to remove these hashtags, otherwise these lines will be ignored by git because hashtags means a comment line for git.
 - Last line is empty.
 
 For example:
