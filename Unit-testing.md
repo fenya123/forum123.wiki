@@ -46,4 +46,4 @@ Assert - это этап проверок результата выполнен�
 
 ***
 
-> Authored by [Rey-Lane](https://github.com/Rey-Lane), edited by: [birthdaysgift](https://github.com/birthdaysgift)
+> Authored by: [Rey-Lane](https://github.com/Rey-Lane), edited by: [birthdaysgift](https://github.com/birthdaysgift)
