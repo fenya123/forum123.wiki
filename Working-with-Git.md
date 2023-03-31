@@ -1,4 +1,4 @@
-## Rebase flow
+### Rebase flow
 We are using "Rebase flow" to work with git. It means that any feature branch will be merge only after rebasing on the last version of `develop`. And after all "work in progress" commits is squashed into one commit with a descriptive commit message.
 
 
